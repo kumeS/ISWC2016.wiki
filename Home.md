@@ -1,3 +1,3 @@
-### Welcome to the "Microscopy ontology provided from RIKEN" wiki!
+### Welcome to the "Microscopy ontology from RIKEN" wiki!
 
 ## Now on progress!!
